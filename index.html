@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS Foundations - Learning Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Arial", sans-serif;
+            background-color: #FFD700;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bg-decoration {
+            position: absolute;
+            z-index: 0;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            border: 2px solid #000;
+            padding: 30px;
+            max-width: 400px;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-header {
+          border-radius: 10px;
+        }
+
+        .learning-tag {
+            background: #FFD700;
+            color: #000;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .publish-date {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #333;
+            line-height: 1.4;
+            margin-bottom: 20px;
+        }
+
+        .author {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .author-avatar {
+border-radius: 50%
+        }
+        .author-name {
+            font-size: 14px;
+            color: #000;
+            font-weight: 500;
+        }
+
+        @media (max-width: 480px) {
+            .card {
+                padding: 20px;
+                margin: 10px;
+            }
+            
+            .title {
+                font-size: 20px;
+            }
+            
+            .bg-decoration {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-header"><img src="assets/images/illustration-article.svg"> </div>
+        <div class="learning-tag">Learning</div>
+        <div class="publish-date">Published 21 Dec 2023</div>
+        <h1 class="title">HTML & CSS foundations</h1>
+        <p class="description">
+            These languages are the backbone of every website, defining structure, content, and presentation.
+        </p>
+        
+        <div class="author">
+            <div class="author-avatar"><img src="assets/images/image-avatar.webp"></div>
+            <span class="author-name">Greg Hooper</span>
+        </div>
+    </div>
+</body>
+</html>
